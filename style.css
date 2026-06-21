@@ -1,0 +1,31 @@
+body{
+    text-align: center;
+    background-color: rosybrown;
+}
+
+h1{
+    font-size: 100px;
+    color: darkmagenta;
+}
+
+label, input{
+    font-size: 50px;
+    color: aliceblue;
+}
+
+input{
+    color: black;
+}
+
+button{
+    border: 2px solid purple;
+    border-radius: 30px;
+    color: white;
+    background-color: darkslateblue;
+    font-size: 35px;
+}
+
+h3{
+    color: rgb(237, 188, 168);
+    font-size: 30px;
+}
